@@ -1,0 +1,23 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# WhatsApp credentials and runtime state
+auth_info/
+data/
+temp/
+tmp/
+logs/
+*.log
+
+# Dependencies and local tooling
+node_modules/
+.npm/
+.pnpm-store/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
